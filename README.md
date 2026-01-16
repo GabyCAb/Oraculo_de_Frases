@@ -40,7 +40,7 @@ Depois, abra no navegador:
 http://localhost:8000
 ________________________________________
 🌐 Versão online
-👉 (--)
+👉 https://gabrielaabreu.github.io/oraculo-sorte/
 ________________________________________
 🎨 Possíveis evoluções
 •	Categorias simbólicas (luz, sombra, cura)
